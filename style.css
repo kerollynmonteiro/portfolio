@@ -106,3 +106,14 @@ h2{text-shadow:4px 4px 0 #4a1d6e}
 @media(prefers-reduced-motion:reduce){#cortina{display:none}}
 .on .an{animation-fill-mode:backwards}
 @media(prefers-reduced-motion:no-preference){.on h1.an{animation:voa .9s 1s backwards,brilho 7s linear infinite}}
+
+
+/* Destaque da experiência atual em TI */
+.linha .atual{background:#e2b3550d;border-left:3px solid var(--ouro);padding:1.5rem 1.5rem 1.5rem 2rem;margin-bottom:2rem;box-shadow:0 0 35px #e2b35515}
+.linha .atual::before{background:var(--ouro);box-shadow:0 0 15px var(--ouro)}
+.status{display:inline-block;color:var(--ouro);font:700 .9rem var(--t);letter-spacing:1px;margin-bottom:.8rem}
+.atual h3{font-size:clamp(1.6rem,3vw,2.5rem)}
+.cargo{color:var(--osso);font-weight:700;font-size:1.2rem}
+.areas{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.areas span{padding:.35rem .8rem;border:1px solid var(--oliva);background:#8a9a4522;color:var(--osso);font-size:.9rem}
+.linha .antes{opacity:.8}
