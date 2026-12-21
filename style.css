@@ -106,13 +106,3 @@ h2{text-shadow:4px 4px 0 #4a1d6e}
 @media(prefers-reduced-motion:reduce){#cortina{display:none}}
 .on .an{animation-fill-mode:backwards}
 @media(prefers-reduced-motion:no-preference){.on h1.an{animation:voa .9s 1s backwards,brilho 7s linear infinite}}
-
-/* experiência: destaque para o suporte de TI */
-.linha>li.atual{padding:1.4rem 1.6rem;margin:0 0 1.8rem 1rem;background:linear-gradient(120deg,#8a9a4555,#2e125088);border:2px solid var(--ouro);box-shadow:0 0 50px #e2b35555}
-.linha>li.atual::before{left:-26px;top:1.6rem;width:22px;height:22px;background:var(--ouro);box-shadow:0 0 18px var(--ouro)}
-.atual small{color:var(--ouro);font-weight:700;font-size:1rem}
-.atual h3{font-size:clamp(1.8rem,4vw,3.2rem)}.atual em{display:block;font-style:normal;color:var(--osso);font-size:.65em}
-.areas{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
-.areas span{padding:.4rem .9rem;background:var(--ouro);color:#1c1406;font-weight:700}
-.antes{font-size:.88rem;opacity:.8}.antes h3{font-size:1rem}.antes .evolucao span{padding:.4rem 1.4rem}
-@media(max-width:760px){.linha>li.atual{padding:1rem}.areas span{font-size:.85rem}.antes .evolucao{grid-template-columns:1fr 1fr}.antes small{font-size:.7rem}}
